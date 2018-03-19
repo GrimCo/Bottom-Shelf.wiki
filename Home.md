@@ -9,6 +9,8 @@ _Added Textures for:_
 * Cocktail (Cloudy)
 * Wine Glass
 * Wine Glass (Cloudy)
+* Jug
+* Jug (Cloudy)
 
 By default the normal variants are roughly 60% opacity, the Cloudy variants are 90%. Currently working drinks include _Aldebran Whiskey_, _Pan Galactic Gargle Blaster_, and _Janx Spirit_. These drinks do not have recipes nor are their effects their finalized.
 
