@@ -14,4 +14,4 @@ _Added Textures for:_
 
 By default the normal variants are roughly 60% opacity, the Cloudy variants are 90%. Currently working drinks include _Aldebran Whiskey_, _Pan Galactic Gargle Blaster_, and _Janx Spirit_. These drinks do not have recipes nor are their effects their finalized.
 
-Bottom Shelf is going to be designed around two basic operating modes: recipeless 'basic mode', and recipe mode (which will kick in when the presence of a mod like _Pam's HarvestCraft_ is detected).
+Bottom Shelf is going to be designed around two basic operating modes: recipeless 'basic mode', and recipe mode (which will kick in when the presence of a mod like _Pam's HarvestCraft_ is detected). Custom drinks are planned via config file, allowing for modpack creators to add their own themed drinks.
